@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pth
+
+# ML
+src/checkpoints/
+
+# Generated / build
+docs/
+dist/
+build/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
